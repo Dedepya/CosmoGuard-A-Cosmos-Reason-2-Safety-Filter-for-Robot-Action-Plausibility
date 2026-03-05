@@ -1,0 +1,13 @@
+# config.yaml — Cosmos Cookoff Pipeline Configuration
+
+model:
+  model_id: "nvidia/cosmos-reason2"
+  endpoint: "local"          # "local" or "nvidia_api"
+  max_tokens: 512
+  temperature: 0.2
+
+pipeline:
+  fps_sample_rate: 2.0       # Frames per second to extract from video
+  max_frames: 8              # Maximum frames sent to the model
+  confidence_threshold: 0.75 # Verdicts below this become UNCERTAIN
+  device: "cuda"             # "cuda" or "cpu"
