@@ -1,0 +1,8 @@
+{
+  "name": "CosmoGuard Safety Filter",
+  "description": "An egocentric physical reasoning agent for warehouse robotics that evaluates whether planned robot actions are physically plausible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
